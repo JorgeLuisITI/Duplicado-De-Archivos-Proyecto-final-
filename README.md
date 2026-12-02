@@ -12,3 +12,7 @@ Martínez López Jorge Luis
 López Albavera Ángel Einar  
 
 Otoño 2026 
+
+##Pasos para las instrucciones de ejecución
+
+**Paso 1**
