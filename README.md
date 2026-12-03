@@ -20,6 +20,8 @@ Es necesario tener descargado el MSYS2 y su carpeta bin registrada en el PATH de
 Por si acaso no llega a ejecutar, es por la biblioteca openssl, puede quitarlo o puede descargar el OpenSSL, lo que mas se acomode.
 Todos los archivos se encuentran dentro del ZIP.
 
+## Programa hecho en C++
+
 ## Pasos para las instrucciones de ejecución
 
 **Paso 1:**
