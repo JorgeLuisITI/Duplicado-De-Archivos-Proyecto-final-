@@ -36,6 +36,6 @@ Durante la ejecución del código se te pedirá que indiques la ruta de la carpe
 
 **Paso 4**
 Para obtener su reporte después de la ejecución del programa, se creará automáticamente dentro de la carpeta o directorio donde tenga
-todos los archivos del programa. El programa indica en carpeta se guardo.
+todos los archivos del programa. El programa indica en que carpeta se guardó.
 
 ## Este programa requiere que todos los archivos esten en una misma carpeta o directorio
