@@ -13,7 +13,7 @@ López Albavera Ángel Einar
 
 Otoño 2026 
 
-## Especificaciones para poder ejecutar el programa##
+## Especificaciones para poder ejecutar el programa
 
 Es necesario que absolutamente todos los archivos se descarguen, no se puede dejar uno solo sin descargar.
 Es necesario tener descargado el MSYS2 y su carpeta bin registrada en el PATH de windows.
