@@ -1,4 +1,4 @@
-# Duplicado-De-Archivos-Proyecto-final-
+# Detector de archivos duplicados
 ## Datos generales
 
 Estructuras de Datos y sus Aplicaciones 
