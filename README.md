@@ -36,4 +36,4 @@ Durante la ejecución del código se te pedirá que indiques la ruta de la carpe
 Para obtener su reporte después de la ejecución del programa, se creará automáticamente dentro de la carpeta o directorio donde tenga
 todos los archivos.
 
-## Este programa requiere que todos los archivos esten en unas misma carpeta o directorio
+## Este programa requiere que todos los archivos esten en una misma carpeta o directorio
